@@ -12,11 +12,6 @@ Se tiver um celular rooteado, pode usar a versão para o Termux que funciona no 
 <BR><BR>
 Ajuste sua interface de red<h1 align="center">Script SNR</h1>
 
-<BR><BR>
-<p align=center>
-  <img width="432" height="290" alt="script_SNR_tela" src="https://github.com/user-attachments/assets/a5e1845f-25f2-4811-b411-6f7bd78fd009" />
-</p>
-
 ## O script:
 Script para ver o SNR de uma conexão wifi.   
 Esse script requer root e também depende do pacote **iw**. (instale caso não esteja instalado).   
