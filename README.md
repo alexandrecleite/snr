@@ -2,7 +2,7 @@
 
 <BR><BR>
 <p align=center>
-  <img width="432" height="290" alt="script_SNR_tela" src="https://github.com/user-attachments/assets/a5e1845f-25f2-4811-b411-6f7bd78fd009" />
+  <img width="432" height="290" alt="script_SNR_tela" src="https://github.com/user-attachments/assets/22b474f3-e3ed-4915-88bf-3cbd0803fb64" />
 </p>
 
 ## O script:
