@@ -1,3 +1,14 @@
+<div align="center">
+
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/alexandrecleite/snr?style=for-the-badge&color=blue)](https://github.com/alexandrecleite/snr/releases/latest)
+[![GitHub all releases](https://img.shields.io/github/downloads/alexandrecleite/snr/total?style=for-the-badge&color=brightgreen)](https://github.com/alexandrecleite/snr/releases)
+![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Android%20(Termux)-3DDC84?style=for-the-badge&logo=linux&logoColor=white)
+![Shell Script](https://img.shields.io/badge/Language-Bash%20%2F%20Shell-blueviolet?style=for-the-badge&logo=gnubash&logoColor=white)
+![Root Required](https://img.shields.io/badge/Root-Optional%20(Android)-orange?style=for-the-badge&logo=magisk&logoColor=white)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge)](https://github.com/alexandrecleite/snr/blob/main/LICENSE)
+
+</div>
+
 <h1 align="center">Script SNR</h1>
 
 <br><br>
